@@ -45,8 +45,8 @@ class _MyAppState extends State<MyApp> {
 
     final savedColorValue = box.get('seedColor', defaultValue: Colors.deepPurple.value);
 
-    final savedIp = box.get('customIp', defaultValue: '192.168.100.72');
-    final savedPort = box.get('customPort', defaultValue: 3000);
+    final savedIp = box.get('customIp', defaultValue: '');
+    final savedPort = box.get('customPort', defaultValue: 0);
 
     setState(() {
       _themeMode = savedMode == 'dark' ? ThemeMode.dark : ThemeMode.light;
