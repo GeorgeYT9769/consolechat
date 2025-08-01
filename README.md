@@ -28,7 +28,7 @@ To run this application, you need to have:
 
 *   [Flutter SDK](https://flutter.dev/docs/get-started/install "null") installed.
 
-*   A running TCP server to connect to. The app is designed to work with a basic server that accepts and echoes text messages. Get it from /python/server.py (needs Python 3).
+*   A running TCP server to connect to. The app is designed to work with a basic server that accepts and echoes text messages. Get it from /python/server.py or Releases page (needs Python 3).
 
 Dependencies
 ------------
